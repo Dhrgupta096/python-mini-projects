@@ -141,6 +141,7 @@ A daily collection of clean, standard-library Python mini-projects and classic g
 | Day 133 | Python Algorithm Challenge #133 | [`day133_challenge_133/challenge_133.py`](day133_challenge_133/challenge_133.py) | ✅ Completed |
 | Day 134 | Python Algorithm Challenge #134 | [`day134_challenge_134/challenge_134.py`](day134_challenge_134/challenge_134.py) | ✅ Completed |
 | Day 135 | Python Algorithm Challenge #135 | [`day135_challenge_135/challenge_135.py`](day135_challenge_135/challenge_135.py) | ✅ Completed |
+| Day 136 | Python Algorithm Challenge #136 | [`day136_challenge_136/challenge_136.py`](day136_challenge_136/challenge_136.py) | ✅ Completed |
 
 ## Upcoming Queue
 
