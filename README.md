@@ -148,6 +148,7 @@ A daily collection of clean, standard-library Python mini-projects and classic g
 | Day 140 | Python Algorithm Challenge #140 | [`day140_challenge_140/challenge_140.py`](day140_challenge_140/challenge_140.py) | ✅ Completed |
 | Day 141 | Python Algorithm Challenge #141 | [`day141_challenge_141/challenge_141.py`](day141_challenge_141/challenge_141.py) | ✅ Completed |
 | Day 142 | Python Algorithm Challenge #142 | [`day142_challenge_142/challenge_142.py`](day142_challenge_142/challenge_142.py) | ✅ Completed |
+| Day 143 | Python Algorithm Challenge #143 | [`day143_challenge_143/challenge_143.py`](day143_challenge_143/challenge_143.py) | ✅ Completed |
 
 ## Upcoming Queue
 
