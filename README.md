@@ -164,6 +164,7 @@ A daily collection of clean, standard-library Python mini-projects and classic g
 | Day 156 | Python Algorithm Challenge #156 | [`day156_challenge_156/challenge_156.py`](day156_challenge_156/challenge_156.py) | ✅ Completed |
 | Day 157 | Python Algorithm Challenge #157 | [`day157_challenge_157/challenge_157.py`](day157_challenge_157/challenge_157.py) | ✅ Completed |
 | Day 158 | Python Algorithm Challenge #158 | [`day158_challenge_158/challenge_158.py`](day158_challenge_158/challenge_158.py) | ✅ Completed |
+| Day 159 | Python Algorithm Challenge #159 | [`day159_challenge_159/challenge_159.py`](day159_challenge_159/challenge_159.py) | ✅ Completed |
 
 ## Upcoming Queue
 
