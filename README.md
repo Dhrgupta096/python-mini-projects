@@ -173,6 +173,7 @@ A daily collection of clean, standard-library Python mini-projects and classic g
 | Day 165 | Python Algorithm Challenge #165 | [`day165_challenge_165/challenge_165.py`](day165_challenge_165/challenge_165.py) | ✅ Completed |
 | Day 166 | Python Algorithm Challenge #166 | [`day166_challenge_166/challenge_166.py`](day166_challenge_166/challenge_166.py) | ✅ Completed |
 | Day 167 | Python Algorithm Challenge #167 | [`day167_challenge_167/challenge_167.py`](day167_challenge_167/challenge_167.py) | ✅ Completed |
+| Day 168 | Python Algorithm Challenge #168 | [`day168_challenge_168/challenge_168.py`](day168_challenge_168/challenge_168.py) | ✅ Completed |
 
 ## Upcoming Queue
 
